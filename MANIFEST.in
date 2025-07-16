@@ -1,0 +1,7 @@
+include README.md
+include config.example.json
+recursive-include docs *.md
+recursive-include scenarios *.json
+recursive-include c_parser *.c *.h
+recursive-include rust_protocol *.toml *.rs
+recursive-include tests *.py
