@@ -1,0 +1,15 @@
+{
+  "retry": {
+    "max_attempts": 4,
+    "initial_delay_s": 0.01,
+    "backoff_multiplier": 2.0,
+    "max_delay_s": 0.1
+  },
+  "simulator": {
+    "seed": 42,
+    "firmware_version": "sim-fw-2.5.0-review",
+    "initial_battery_level": 72,
+    "response_cache_size": 128
+  },
+  "trace_jsonl": "artifacts/default_trace.jsonl"
+}
