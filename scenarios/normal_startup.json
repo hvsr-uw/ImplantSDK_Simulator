@@ -1,0 +1,11 @@
+{
+  "name": "normal_startup_and_recording",
+  "seed": 7,
+  "steps": [
+    {"action": "hello", "expect": "HELLO_ACK"},
+    {"action": "status", "expect": "STATUS_RESPONSE"},
+    {"action": "start_recording", "expect": "RECORDER_EVENT"},
+    {"action": "stop_recording", "expect": "RECORDER_EVENT"},
+    {"action": "status", "expect": "STATUS_RESPONSE"}
+  ]
+}

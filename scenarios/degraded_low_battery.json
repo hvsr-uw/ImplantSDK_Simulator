@@ -1,0 +1,10 @@
+{
+  "name": "degraded_low_battery_blocks_recording",
+  "seed": 21,
+  "steps": [
+    {"action": "hello", "expect": "HELLO_ACK"},
+    {"action": "charger_event", "payload": {"charger_state": "disconnected", "battery_level": 12}, "expect": "ACK"},
+    {"action": "status", "expect": "STATUS_RESPONSE"},
+    {"action": "start_recording", "expect": "NACK"}
+  ]
+}
