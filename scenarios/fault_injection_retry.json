@@ -1,0 +1,10 @@
+{
+  "name": "retry_after_malformed_response",
+  "seed": 11,
+  "steps": [
+    {"action": "hello", "expect": "HELLO_ACK"},
+    {"action": "status", "fault": "bad_checksum", "expect": "STATUS_RESPONSE"},
+    {"action": "charger_event", "payload": {"charger_state": "charging", "battery_level": 41}, "expect": "ACK"},
+    {"action": "start_recording", "expect": "NACK"}
+  ]
+}
