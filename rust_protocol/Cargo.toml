@@ -1,0 +1,12 @@
+[package]
+name = "implantsdk-protocol"
+version = "0.1.0"
+edition = "2021"
+description = "Rust packet codec for the ImplantSDKSim binary protocol"
+license = "MIT"
+
+[lib]
+name = "implantsdk_protocol"
+path = "src/lib.rs"
+
+[dependencies]
